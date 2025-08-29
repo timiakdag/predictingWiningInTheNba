@@ -1,0 +1,9 @@
+Required packages
+
+pandas,numpy,matplotlib version 3.7.3,lime,lime_tabular, seaborn, sklearn
+
+From the anaconda prompt 
+
+pip install pandas
+pip install numpy
+pip install matplotlib==3.7.3
